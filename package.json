@@ -1,0 +1,19 @@
+{
+  "name": "campuspulse",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @campuspulse/web",
+    "build": "npm run build --workspace @campuspulse/web",
+    "lint": "npm run lint --workspace @campuspulse/web",
+    "typecheck": "npm run typecheck --workspace @campuspulse/web",
+    "start": "npm run start --workspace @campuspulse/web"
+  }
+}

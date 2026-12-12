@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Features } from "@/components/shared/features";
+export default function Home() { return <main className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-20"><section className="max-w-3xl space-y-6"><p className="text-sm font-semibold uppercase tracking-widest text-primary">Campus food intelligence</p><h1 className="text-5xl font-bold leading-[1.08] tracking-tight sm:text-7xl">Good food.<br/>Better campus.</h1><p className="max-w-xl text-lg leading-relaxed text-muted-foreground">Predict demand, understand mess menus and discover smarter ways to eat together. Built for student life.</p><Button asChild size="lg"><Link href="/dashboard">Explore the workspace <ArrowRight size={18}/></Link></Button><p className="text-xs text-muted-foreground">Independent hackathon project · Not an official Swiggy service</p></section><section className="mt-16 space-y-4" aria-label="Planned features"><h2 className="text-2xl font-semibold">One connected food experience</h2><Features/></section></main>; }

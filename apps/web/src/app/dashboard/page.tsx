@@ -1,0 +1,3 @@
+import { HealthCard } from "@/features/system/health-card";
+import { Features } from "@/components/shared/features";
+export default function Dashboard() { return <main className="mx-auto max-w-6xl space-y-8 px-4 py-10 sm:px-8"><div className="space-y-2"><p className="text-sm font-semibold text-primary">Developer workspace · Step 1</p><h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Campus overview</h1><p className="text-muted-foreground">Foundation preview. Authentication and campus data are not connected yet.</p></div><HealthCard/><section className="space-y-4"><h2 className="text-xl font-semibold">Upcoming modules</h2><Features/></section></main>; }
